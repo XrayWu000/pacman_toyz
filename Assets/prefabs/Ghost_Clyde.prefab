@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2339431395323266440
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 316989508875676607, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_Name
+      value: Ghost_Clyde
+      objectReference: {fileID: 0}
+    - target: {fileID: 5499779400251134591, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: initialDirection.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6359908799540300835, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_Color.b
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 6359908799540300835, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_Color.g
+      value: 0.73333335
+      objectReference: {fileID: 0}
+    - target: {fileID: 6359908799540300835, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_Color.r
+      value: 0.972549
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6798778749581687737, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8146465113773782256, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: initialBehavior
+      value: 
+      objectReference: {fileID: 582050354166499042}
+    - target: {fileID: 8408085678620299712, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 7391304e6dcdc594484288107bfd217f, type: 3}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+--- !u!114 &582050354166499042 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2910609327270118250, guid: 939dae046dc13464f8db64867b2703f2, type: 3}
+  m_PrefabInstance: {fileID: 2339431395323266440}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 179b05eec523c53449e70d01ef99eea6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
